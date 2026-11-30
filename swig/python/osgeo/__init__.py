@@ -37,7 +37,8 @@ del swig_import_helper
 
 __version__ = _gdal.__version__ = _gdal.VersionInfo("RELEASE_NAME")
 
-gdal_version = tuple(int(s) for s in str(__version__).split('.') if s.isdigit())[:3]
+gdal_version = tuple(int(s) for s in str(__version__).split(
+    '+')[0].split('.') if s.isdigit())[:3]
 python_version = tuple(version_info)[:3]
 
 # Setting this flag to True will cause importing osgeo to fail on an unsupported Python version.
