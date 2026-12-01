@@ -85,6 +85,7 @@ if (EXISTS ${GDAL_ROOT_SOURCE_DIR}/.git)
 else()
     set(GDAL_DEV_SUFFIX "")
 endif()
+set(GDAL_DEV_SUFFIX "+gem261118")
 
 # Used for GDAL docker builds
 set(GDAL_SHA1SUM "$ENV{GDAL_SHA1SUM}")
